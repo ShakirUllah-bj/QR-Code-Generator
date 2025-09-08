@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      src="https://kit.fontawesome.com/3fb846fa1a.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Generate QR Code</h2>
+      <input type="text" placeholder="Type Your Text or URL Here" />
+
+      <div id="alert-box">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <span><b>warning</b> Please Type Text/URL</span>
+      </div>
+
+      <p id="QR-text"></p>
+      <div id="imgBox">
+        <img src="" alt="Qr code" target="_blank" />
+      </div>
+      <button id="Generate">Generate</button>
+      <button id="download">Download</button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom right, darkblue, lightblue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 90%;
+  width: 350px;
+  padding: 8px 12px;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.container h2 {
+  text-align: center;
+  margin: 10px;
+}
+
+.container h2::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: 5px;
+  background-color: black;
+}
+
+.container input {
+  outline: none;
+  width: 100%;
+  border: 1px solid black;
+  padding: 15px 10px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+#QR-text {
+  margin-top: 10px;
+  text-align: center;
+  font-weight: lighter;
+  overflow: hidden;
+  display: none;
+}
+
+#alert-box {
+  display: none;
+}
+
+#alert-box.alert-box {
+  width: 100%;
+  padding: 5px;
+  background-color: #fff3cd;
+  border-radius: 4px;
+  display: block;
+  position: relative;
+  margin: auto;
+}
+i {
+  color: red;
+  margin-right: 5px;
+}
+
+.alert-box::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  background-color: black;
+  width: 100%;
+  height: 2px;
+  left: 0;
+
+  animation: anim 1.5s forwards linear;
+}
+
+@keyframes anim {
+  0% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+#imgBox {
+  max-height: 0;
+  margin: 0 auto;
+  width: 200px;
+  overflow: hidden;
+  transition: all 2s;
+}
+
+#imgBox img {
+  width: 100%;
+}
+
+#imgBox.show-img {
+  max-height: 200px;
+}
+
+#Generate,
+#download {
+  width: 100%;
+  padding: 15px 0;
+  margin-block: 8px;
+  text-align: center;
+  font-weight: bold;
+  font-size: large;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  background-color: rgb(64, 66, 217);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 5px rgb(86, 84, 84);
+  transition: all 0.1s;
+}
+
+#download {
+  background-color: #28a745;
+  color: black;
+  display: none;
+}
+
+#Generate:hover {
+  background-color: rgb(13, 15, 179);
+  box-shadow: 1px 1px 8px rgb(86, 84, 84);
+}
+
+#download:hover {
+  background-color: #218838;
+  box-shadow: 1px 1px 8px rgb(86, 84, 84);
+}
